@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport"
+        content="width=device-width,intial-scale=1.0">
+        <title> Abdulmojeed Teslimat Omolade - INS2025 Assignemnt</title>
+        <style>/* Page styling */
+        body{
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            background-color: #f4f6f9;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        /* main headingg styling*/
+        h1{
+            text-align: center;
+            color: #ffffff;
+            background-color: #1e3a8a;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        /*section styling*/
+        section{
+            background-color: white;
+            padding: 30px;
+            margin: 20px auto;
+            max-width: 800px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        h2{
+            color: #1e3a8a;
+        }
+
+        /* email botton styling */
+        #send-btn{
+            color: black;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+
+        }
+
+        #send-btn:hover{
+            opacity: 0.9;
+        }
+        </style>
+        
+    </head>
+    <body>
+
+        <!-- Main page heading-->
+        <h1> INS 205 Static Web Application</h1>
+
+        <!--Introduction section-->
+        <section>
+            <h2> About Me </h2>
+            
+            <p> <strong> Name:</strong> Abdulmojeed Teslimat Omolade </p>
+            <p> <strong> Department:</strong> Computer Science </p>
+            <p> <strong> Matric Number:</strong> UJ/2025/CP/0306 </p>
+            <p> <strong> Level:</strong> 200 Level </p>
+
+            <p> I am a Computer Science student at the University of Jos with an interest in UX/UI Design. I enjoy learning how to 
+                create different visual contents, Social Media Posts using Figma and CorelDraw. </p>
+
+        <section> 
+        <!-- Course Information Section -->
+        <section> 
+        <h2> About This Page </h2>
+        <p> This webpage was created as part of the INS2025 Assignemnt. The purpose of this assignment is to demostrate the use of HTML5
+            and CSS in building a simple static web application without using external frameworks. 
+        </p>
+        <p> The page contains structured content using sections, styling with CSS, and a functional email contact button. 
+            It also includes a JavaScript asseesment instructions. 
+        </p>
+
+        <section> 
+            <!-- Contact Section -->
+            <section> 
+                <h2> Contact </h2>
+                <!--- Working Mailto button-->
+                <a href="mailto: 2025CP0306@unijos.edu.ng">
+                <button id="send-btn">Send Email </button>
+                </a>
+            </section>
+            <script>
+            /* Matric-number button colour */
+            const matric = "UJ/2025/CP/0306"; 
+            function hashString(str){
+                let hash = 0; 
+                for (let i = 0; i <str.length; i++)
+            {
+                hash = (hash*31+str.charCodeAt(i))>>>0;
+            }
+            return hash;
+            }
+            </script>
+            <body>
+</html>
